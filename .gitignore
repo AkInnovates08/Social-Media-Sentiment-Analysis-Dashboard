@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+data/raw/*.csv
+data/processed/*.csv
+
+models/*.pkl
+
+.DS_Store
+.ipynb_checkpoints/
