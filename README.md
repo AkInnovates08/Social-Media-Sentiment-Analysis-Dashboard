@@ -4,6 +4,9 @@ An industry-ready NLP + Machine Learning project built using the **IMDB Dataset 
 
 This project helps classify movie reviews into **Positive** and **Negative** sentiments using **TF-IDF + Logistic Regression**, and presents the results using an attractive real-time dashboard.
 
+Xquik is an independent third-party service. Not affiliated with X Corp.
+"Twitter" and "X" are trademarks of X Corp.
+
 ---
 
 # 📌 Project Overview
@@ -177,7 +180,7 @@ Social-Media-Sentiment-Analysis-Dashboard/
 ## Step 1: Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_REPO_LINK
+git clone https://github.com/AkInnovates08/Social-Media-Sentiment-Analysis-Dashboard.git
 cd Social-Media-Sentiment-Analysis-Dashboard
 ```
 
@@ -265,6 +268,19 @@ python src/predict.py
 ```bash
 streamlit run app/streamlit_app.py
 ```
+
+---
+
+# 📥 CSV Uploads
+
+The dashboard includes a sidebar uploader for review and tweet CSV files. It
+accepts `review`, `clean_review`, `text`, `content`, `tweet_text`, `tweet`,
+`full_text`, `body`, or `caption` columns, so Xquik and TweetClaw exports can be
+scored without renaming fields first.
+
+When an uploaded CSV has no `sentiment` column, the saved model predicts labels
+for every non-empty text row. Empty text rows are skipped and reported in the
+sidebar.
 
 ---
 
